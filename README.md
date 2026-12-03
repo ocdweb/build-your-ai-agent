@@ -22,7 +22,7 @@ Deploy everything except `README.md` and `.gitignore` (both are harmless if uplo
 
 ## Before going live (still to do)
 
-1. **"Get started" buttons.** Already set. All four point to `https://legacymedia.oneclickdigital.net.au/ai-assistant`. To change the destination later, find and replace that URL in `index.html`.
+1. **"Get started" buttons.** Already set. All four point to `https://legacymedia.oneclickdigital.net.au/build-your-ai-agent`. To change the destination later, find and replace that URL in `index.html`.
 2. **Domain-specific tags** in `<head>` of `index.html`:
    - Uncomment `<link rel="canonical" href="https://YOUR-DOMAIN/">`
    - Add `<meta property="og:url" content="https://YOUR-DOMAIN/">`
